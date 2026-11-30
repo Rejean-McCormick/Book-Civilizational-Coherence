@@ -244,6 +244,12 @@ architecture/CORPUS_GENESIS_AND_CONVERGENCE.md
 
 The distinction matters because retrospective structural convergence is not the same claim as direct top-down derivation.
 
+## Companion A — Architectures of Coherence
+
+The [architecture companion](companions/architectures-of-coherence/README.md) develops the practical infrastructure corresponding to the flagship's conversion-loss argument: a civilizational trellis, structured knowledge, language, education, contextual credibility, cooperation, local sovereignty and qualification. Its [traceability matrix](companions/architectures-of-coherence/TRACEABILITY.md) links mechanisms to the existing claim ledger and scenarios.
+
+This is a working companion, not a replacement for the governed flagship specification or evidence of overall deployment. The flagship remains independent of the particular implementation. The companion's editorial scope is architectural and impersonal; the separate narrative corpus remains unchanged.
+
 # Book Structure
 
 ## Part I — Distributed Intelligence and Coherence

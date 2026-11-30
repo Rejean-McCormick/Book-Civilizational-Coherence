@@ -114,7 +114,7 @@ The 25 detailed specs do not need to be loaded for every global consistency pass
 - `chapter_briefs/` — 25 normalized chapter contracts.
 - `chapters/` — preserved detailed research specifications.
 - `conclusion/` — conclusion specification.
-- `series/` — optional companion-book strategy.
+- `series/` — companion-book strategy; see [Architectures of Coherence](../companions/architectures-of-coherence/README.md) for the working architectural companion outside this pack.
 - `meta/` — provenance and historical validation.
 - `VALIDATION_REPORT.md` — V2 validation.
 - `CHANGELOG_V2.md` — exact changes from V1.

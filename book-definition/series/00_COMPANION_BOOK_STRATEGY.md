@@ -22,6 +22,8 @@ Possible scope:
 
 This can be substantially more technical and implementation-specific.
 
+**Working companion now instantiated:** [Architectures of Coherence](../../companions/architectures-of-coherence/README.md), subtitled *From Cosmomimicry to Collective Intelligence*. The architectural synthesis develops knowledge, language, education, collective judgment, cooperation, sovereignty, composition and qualification. Its [traceability matrix](../../companions/architectures-of-coherence/TRACEABILITY.md) maps mechanisms to existing claims and scenarios. It remains a working companion, not a frozen manuscript or new canonical premise. The flagship's authority order and removal test remain unchanged. Personal and religious narrative are outside this companion's editorial scope; Companion B remains separate.
+
 ## Companion B — Narrative Infrastructures / The Surreal
 
 Possible scope:
