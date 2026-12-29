@@ -192,3 +192,7 @@ Conditional final proposition:
 ## Suggested last sentence
 
 > **A civilization becomes better at becoming better not when it finally stops failing, but when fewer of its failures have to be wasted.**
+
+## December 2026 alignment
+
+After the derivation, the conclusion may name the human potential multiplier: activation, composition, accumulation and independently governed propagation potentially turn local successes into conditions for future action elsewhere. Preserve weak/strong forms; authority, non-domination, contextual evidence, rights and correction bound the ambition. No numerical estimate or victory claim.

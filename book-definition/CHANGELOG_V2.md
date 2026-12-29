@@ -57,3 +57,11 @@
 - added explicit guardrails against over-generalization, AI self-confirmation and domain erasure;
 - linked the scenario library to conceptual regression testing of reusable patterns;
 - updated claims, risks, traceability, relevant chapter briefs and writing controls.
+
+## 2026-12-29 — Human potential multiplier alignment
+
+- Added the governed synthesis in core/23_HUMAN_POTENTIAL_MULTIPLIER.md under the existing high-authority state; no new formula or replacement thesis.
+- Clarified shared organizational functions, activation, composition, accumulation, cross-organizational feedback and independent replication.
+- Recorded prospective claims C48–C49 with traceability/risk entries; defined bounded measures and disconfirmation, with advice distinct from authority.
+- Aligned chapter briefs 15, 17, 21, 22–25, the Chapter 22 current-authority supplement, Part VI, introduction/conclusion and example registry.
+- The Québec technician example is hypothetical. kOA remains a laboratory, not proof. No manuscript, empirical data, technical qualification, historical source manifest or historical validation count was invented.

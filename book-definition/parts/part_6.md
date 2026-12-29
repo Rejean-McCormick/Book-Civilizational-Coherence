@@ -11,6 +11,10 @@ Close the loop from outcomes to reusable capability, human mastery, measurement 
 
 **Status:** conceptual reading order, not a mandatory literal workflow.
 
+## Multiplier alignment
+
+Chapter 22 derives how action can create reusable future capability and how lawful, independent transfers may propagate returns across organizations. Chapter 23 tests whether people can reproduce that capability; Chapter 24 operationalizes and compares gains, costs and autonomy; Chapter 25 defines disconfirmation. Treat the cross-organizational C48 claim as contingent; the part chain remains unchanged.
+
 ## Exit state
 The conclusion can argue for recursive improvement without finality or inevitability.
 

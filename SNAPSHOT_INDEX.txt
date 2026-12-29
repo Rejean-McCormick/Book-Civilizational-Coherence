@@ -1,0 +1,267 @@
+ZmartZnap snapshot file index
+Source root: C:\mycode\01-Text_Based_Git\Civilisational_Coherence
+Files included: 261
+
+.github/.gitkeep
+.github/ISSUE_TEMPLATE/.gitkeep
+.github/workflows/.gitkeep
+.gitignore
+architecture/.gitkeep
+architecture/ARCHITECTURAL_GENESIS_AND_GENERALIZATION_METHOD.md
+architecture/CENTRALITY_AND_ARTICULATION_HUB.md
+architecture/CORPUS_GENESIS_AND_CONVERGENCE.md
+architecture/ECOSYSTEM_SOURCE_REGISTRY.md
+architecture/ekoh/.gitkeep
+architecture/ethikos/.gitkeep
+architecture/federation/.gitkeep
+architecture/IMPLEMENTATION_SOURCE_POLICY.md
+architecture/KINTSUGI_ARTICULATION_MODEL.md
+architecture/koa/.gitkeep
+architecture/konnaxion/.gitkeep
+architecture/kristal/.gitkeep
+architecture/MODULE_INDEX.md
+architecture/open-good/.gitkeep
+architecture/open-good/OPEN_GOOD.md
+architecture/orgo/.gitkeep
+architecture/RIGHTS_AND_REPLICATION_MATRIX.md
+architecture/semantik-architect/.gitkeep
+architecture/semantik/.gitkeep
+architecture/sentient/.gitkeep
+architecture/smart-vote/.gitkeep
+architecture/uckk/.gitkeep
+book-definition/CHANGELOG_V2.md
+book-definition/chapter_briefs/ch01.md
+book-definition/chapter_briefs/ch02.md
+book-definition/chapter_briefs/ch03.md
+book-definition/chapter_briefs/ch04.md
+book-definition/chapter_briefs/ch05.md
+book-definition/chapter_briefs/ch06.md
+book-definition/chapter_briefs/ch07.md
+book-definition/chapter_briefs/ch08.md
+book-definition/chapter_briefs/ch09.md
+book-definition/chapter_briefs/ch10.md
+book-definition/chapter_briefs/ch11.md
+book-definition/chapter_briefs/ch12.md
+book-definition/chapter_briefs/ch13.md
+book-definition/chapter_briefs/ch14.md
+book-definition/chapter_briefs/ch15.md
+book-definition/chapter_briefs/ch16.md
+book-definition/chapter_briefs/ch17.md
+book-definition/chapter_briefs/ch18.md
+book-definition/chapter_briefs/ch19.md
+book-definition/chapter_briefs/ch20.md
+book-definition/chapter_briefs/ch21.md
+book-definition/chapter_briefs/ch22.md
+book-definition/chapter_briefs/ch23.md
+book-definition/chapter_briefs/ch24.md
+book-definition/chapter_briefs/ch25.md
+book-definition/chapters/ch01.md
+book-definition/chapters/ch02.md
+book-definition/chapters/ch03.md
+book-definition/chapters/ch04.md
+book-definition/chapters/ch05.md
+book-definition/chapters/ch06.md
+book-definition/chapters/ch07.md
+book-definition/chapters/ch08.md
+book-definition/chapters/ch09.md
+book-definition/chapters/ch10.md
+book-definition/chapters/ch11.md
+book-definition/chapters/ch12.md
+book-definition/chapters/ch13.md
+book-definition/chapters/ch14.md
+book-definition/chapters/ch15.md
+book-definition/chapters/ch16.md
+book-definition/chapters/ch17.md
+book-definition/chapters/ch18.md
+book-definition/chapters/ch19.md
+book-definition/chapters/ch20.md
+book-definition/chapters/ch21.md
+book-definition/chapters/ch22.md
+book-definition/chapters/ch23.md
+book-definition/chapters/ch24.md
+book-definition/chapters/ch25.md
+book-definition/conclusion/00_CONCLUSION_SPEC.md
+book-definition/core/00_AI_AUTHOR_OPERATING_MANUAL.md
+book-definition/core/00_CANONICAL_STATE.md
+book-definition/core/01_BOOK_CHARTER.md
+book-definition/core/02_EDITORIAL_CONTRACT.md
+book-definition/core/03_EPISTEMIC_PROTOCOL.md
+book-definition/core/04_STYLE_GUIDE.md
+book-definition/core/05_CANONICAL_CONCEPTS.md
+book-definition/core/06_CANONICAL_FORMULAS.md
+book-definition/core/07_KOA_IMPLEMENTATION_BOUNDARIES.md
+book-definition/core/08_NARRATIVE_COHERENCE_AND_SURREAL.md
+book-definition/core/09_CASE_REGISTRY.md
+book-definition/core/10_CONTINUITY_MAP.md
+book-definition/core/11_LENGTH_AND_COMPRESSION_POLICY.md
+book-definition/core/12_AI_WRITING_PROTOCOL.md
+book-definition/core/13_NAMING_AND_TERMINOLOGY.md
+book-definition/core/14_SOURCE_AND_VERSION_POLICY.md
+book-definition/core/15_WHOLE_BOOK_VALIDATION_CHECKLIST.md
+book-definition/core/16_PROMPT_TEMPLATE_WRITE_CHAPTER.md
+book-definition/core/17_CANONICAL_INVARIANTS.md
+book-definition/core/18_DECISION_AND_IDEA_STATUS_REGISTRY.md
+book-definition/core/19_TRACEABILITY_MATRIX.md
+book-definition/core/20_CLAIM_LEDGER.md
+book-definition/core/21_RISK_REGISTER.md
+book-definition/core/22_CENTRALITY_AND_ARTICULATION_HUB.md
+book-definition/core/23_HUMAN_POTENTIAL_MULTIPLIER.md
+book-definition/intro/00_INTRODUCTION_SOURCE_SPEC.md
+book-definition/intro/01_CURRENT_ALIGNMENT_PATCH.md
+book-definition/intro/02_INTRODUCTION_BRIEF.md
+book-definition/MANIFEST.md
+book-definition/meta/source_manifest.json
+book-definition/meta/VALIDATION_REPORT_V1.md
+book-definition/meta/version_v2.json
+book-definition/parts/part_1.md
+book-definition/parts/part_2.md
+book-definition/parts/part_3.md
+book-definition/parts/part_4.md
+book-definition/parts/part_5.md
+book-definition/parts/part_6.md
+book-definition/README.md
+book-definition/series/00_COMPANION_BOOK_STRATEGY.md
+book-definition/VALIDATION_REPORT.md
+companions/architectures-of-coherence/CONTRIBUTING.md
+companions/architectures-of-coherence/docs/01-foundations.md
+companions/architectures-of-coherence/docs/02-knowledge.md
+companions/architectures-of-coherence/docs/03-language.md
+companions/architectures-of-coherence/docs/04-education.md
+companions/architectures-of-coherence/docs/05-collective-intelligence.md
+companions/architectures-of-coherence/docs/06-cooperation.md
+companions/architectures-of-coherence/docs/07-sovereignty.md
+companions/architectures-of-coherence/docs/08-architecture.md
+companions/architectures-of-coherence/docs/09-perspectives.md
+companions/architectures-of-coherence/docs/10-qualification.md
+companions/architectures-of-coherence/docs/11-glossary.md
+companions/architectures-of-coherence/docs/12-sources.md
+companions/architectures-of-coherence/INTEGRATION.md
+companions/architectures-of-coherence/README.md
+companions/architectures-of-coherence/TRACEABILITY.md
+manuscript/.gitkeep
+manuscript/back-matter/.gitkeep
+manuscript/chapters/.gitkeep
+manuscript/citations/.gitkeep
+manuscript/figures/.gitkeep
+manuscript/front-matter/.gitkeep
+manuscript/notes/.gitkeep
+manuscript/parts/.gitkeep
+narrative/.gitkeep
+narrative/archive/.gitkeep
+narrative/educational/.gitkeep
+narrative/fiction/CIVCOHE_ALIGNMENT.md
+narrative/fiction/external/F0018_colin_row.md
+narrative/fiction/FICTION_REGISTRY.md
+narrative/fiction/FICTION_WORK_TEMPLATE.md
+narrative/fiction/HARMONIZATION_UPDATE_2026-08-17.md
+narrative/fiction/INGEST_NOTES_2026-08-17.md
+narrative/fiction/README.md
+narrative/fiction/SOURCE_MANIFEST.md
+narrative/fiction/sources/F0001_lile_revasseur/King Klown et l'asile v2 (7).md
+narrative/fiction/sources/F0002_king_klown_kronicles/King Klown Kronicles v3.docx.md
+narrative/fiction/sources/F0003_konvergence/Konvergence book v4.md
+narrative/fiction/sources/F0004_livre_chaos/add to livre chaos v3.docx
+narrative/fiction/sources/F0004_livre_chaos/analyse structur#U00e9e du livre Chaos.docx
+narrative/fiction/sources/F0004_livre_chaos/Document de r#U00e9f#U00e9rence de style Chaos.docx
+narrative/fiction/sources/F0004_livre_chaos/Livre Chaos draft v1.docx
+narrative/fiction/sources/F0004_livre_chaos/Livre Chaos v1.docx
+narrative/fiction/sources/F0004_livre_chaos/Livre Chaos v2.docx
+narrative/fiction/sources/F0004_livre_chaos/Recherche (ref) livre chaos v1.docx
+narrative/fiction/sources/F0005_auguste_joutes/C_Comp#U00e9titeurs_Index.docx
+narrative/fiction/sources/F0005_auguste_joutes/D1 #U2014 Credo de Pi + Lexique (v1).docx
+narrative/fiction/sources/F0005_auguste_joutes/D2 #U2014 Math#U00e9sis sacr#U00e9e (fondamentaux).docx
+narrative/fiction/sources/F0005_auguste_joutes/D3 #U2014 Langage-puissance.docx
+narrative/fiction/sources/F0005_auguste_joutes/D4 #U2014 Cosmologie de #U03c0.docx
+narrative/fiction/sources/F0005_auguste_joutes/D5 #U2014 Liturgie et mise en sc#U00e8ne.docx
+narrative/fiction/sources/F0005_auguste_joutes/D6 #U2014 P#U00e9dagogie et Q_R.docx
+narrative/fiction/sources/F0005_auguste_joutes/Fils d#U2019id#U00e9es #U00e0 assembler.docx
+narrative/fiction/sources/F0005_auguste_joutes/Fourier d#U00e9compose_.docx
+narrative/fiction/sources/F0005_auguste_joutes/O_kOA_Platform.docx
+narrative/fiction/sources/F0005_auguste_joutes/O_OrdreInquisiteurs.docx
+narrative/fiction/sources/F0005_auguste_joutes/O_PartiDePi.docx
+narrative/fiction/sources/F0005_auguste_joutes/P_Auguste.docx
+narrative/fiction/sources/F0005_auguste_joutes/P_Classique.docx
+narrative/fiction/sources/F0005_auguste_joutes/P_RoiClown.docx
+narrative/fiction/sources/F0005_auguste_joutes/R#U00e9sum#U00e9 de l#U2019univers Joutes.docx
+narrative/fiction/sources/F0005_auguste_joutes/S_AI_Oreillette_Spec.docx
+narrative/fiction/sources/F0005_auguste_joutes/S_MacrosDeck.docx
+narrative/fiction/sources/F0005_auguste_joutes/S_WordBattle_R#U00e8glement.docx
+narrative/fiction/sources/F0005_auguste_joutes/U0_Bible_UniversPi.docx
+narrative/fiction/sources/F0005_auguste_joutes/U1_Dogme_Pi.docx
+narrative/fiction/sources/F0005_auguste_joutes/U2_#U00c9th#U00e9rismeCosmique.docx
+narrative/fiction/sources/F0005_auguste_joutes/U3_Lexique_Symboles.docx
+narrative/fiction/sources/F0006_ninja_arc_en_ciel/Ninja Arc-en-ciel — Parcours initiatique — Paroles (10 chansons) — v2.docx
+narrative/fiction/sources/F0007_royaume_des_nuances/Le Royaume des Nuances — Dossier de présentation pour Robert Lepage — Brouillon.docx
+narrative/fiction/sources/F0008_kin_city/KIN CITY — La Résonance des nuances — Arc narratif et paroles (11 chansons).docx
+narrative/fiction/sources/F0009_la_machine_a_rires/La Machine à rires — Paroles compilées.md
+narrative/fiction/sources/F0009_la_machine_a_rires/La Machine à rires — Présentation complète de l’album.md
+narrative/fiction/sources/F0010_last_laughing_engine/The Last Laughing Engine — Analyse de l’album.txt
+narrative/fiction/sources/F0010_last_laughing_engine/The Last Laughing Engine — Paroles et styles compilés.md
+narrative/fiction/sources/F0011_au_commencement_bug/Au commencement était le Bug — Paroles et styles Suno (11 titres).txt
+narrative/fiction/sources/F0011_au_commencement_bug/Au commencement était le Bug — Présentation de l’album.txt
+narrative/fiction/sources/F0012_la_forme_du_monde/La Forme du Monde — Analyse de l’album.txt
+narrative/fiction/sources/F0012_la_forme_du_monde/La Forme du Monde — Paroles et styles Suno (14 titres).txt
+narrative/fiction/sources/F0013_rire_cosmique/Rire cosmique — Paroles (12 chansons).docx
+narrative/fiction/sources/F0014_rap_konscient/Rap Konscient — Présentation de l’album (16 titres).docx
+narrative/fiction/sources/F0014_rap_konscient/Rap Konscient — Présentation détaillée des 16 titres.docx
+narrative/fiction/sources/F0015_metal_pi/Metal Pi — Descriptions YouTube (8 titres).docx
+narrative/fiction/sources/F0016_hacking_reality/Hacking Reality_ practical guide for the next Christ_26-05-2026_17_15_42 (1).md
+narrative/fiction/sources/F0017_plateforme_connaissance/Livre Plateforme de la connaissance v2.docx (1).md
+narrative/fiction/VALIDATION_REPORT.md
+narrative/king-klown/.gitkeep
+narrative/README.md
+narrative/stress-tests/.gitkeep
+narrative/surreal/.gitkeep
+practice/CIVIC_RESILIENCE_DRILLS.md
+practice/CORPUS_AUTONOMY.md
+practice/EPISTEMIC_RESILIENCE_DRILLS.md
+practice/FOUNDER_FALLIBILITY.md
+practice/PATTERN_REGISTRY.md
+practice/README.md
+README.md
+research/.gitkeep
+research/cases/.gitkeep
+research/citations/.gitkeep
+research/datasets/.gitkeep
+research/empirical/.gitkeep
+research/literature/.gitkeep
+research/source-notes/.gitkeep
+research/SOURCE_LEDGER.md
+research/theory/.gitkeep
+RIGHTS.md
+scenarios/crisis/SCN-CRISIS-001-hostage-response.md
+scenarios/culture/SCN-CULTURE-001-fictional-universe-remix.md
+scenarios/education/SCN-EDU-001-nain-remote-multilingual-school.md
+scenarios/governance/SCN-GOV-001-tattoo-policy-resistance-drill.md
+scenarios/healthcare/SCN-HEALTH-001-multilingual-hospital.md
+scenarios/INDEX.md
+scenarios/knowledge/SCN-KNOW-001-unknown-contributor-kristall.md
+scenarios/knowledge/SCN-KNOW-002-flat-earth-kristal.md
+scenarios/legacy/LEGACY_SCENARIO_MIGRATION.md
+scenarios/MANIFEST.json
+scenarios/PATTERN_LIBRARY.md
+scenarios/README.md
+scenarios/SCENARIO_SCHEMA.md
+tools/.gitkeep
+tools/checks/.gitkeep
+tools/prompts/.gitkeep
+tools/scripts/.gitkeep
+tools/templates/.gitkeep
+validation/.gitkeep
+validation/adversarial-tests/.gitkeep
+validation/book/.gitkeep
+validation/claims/.gitkeep
+validation/epistemic/.gitkeep
+validation/falsifiability/.gitkeep
+validation/implementation/.gitkeep
+validation/implementation/IMPLEMENTATION_STATUS_MATRIX.md
+working/.gitkeep
+working/architecture/.gitkeep
+working/archive/.gitkeep
+working/drafts/.gitkeep
+working/experiments/.gitkeep
+working/narrative/.gitkeep
+working/notes/.gitkeep
+working/outlines/.gitkeep
+
+Index file: SNAPSHOT_INDEX.txt

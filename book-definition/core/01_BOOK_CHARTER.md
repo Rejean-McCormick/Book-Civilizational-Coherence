@@ -32,6 +32,10 @@ FutureCapacity
 The intellectual center is in the arrows.
 
 
+## The multiplier hypothesis
+
+The shared functions of human organizations make the conversion model relevant beyond a single technology or sector. Activation, composition and accumulation can improve a local starting point; reusable returns from one independent organization may improve another and feed back into the first. The strong form is a testable cross-organizational claim, not automatic improvement or universal convergence. See [the governed synthesis](23_HUMAN_POTENTIAL_MULTIPLIER.md).
+
 ## Distributed intelligence and distributed potential
 
 The title uses **distributed intelligence** for clarity, while the theory operates on a broader category:

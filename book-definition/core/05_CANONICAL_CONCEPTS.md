@@ -288,3 +288,7 @@ Generalization \neq ForcedUniformity
 \]
 
 **Status:** accepted project design discipline / testable architectural hypothesis.
+
+## Human potential multiplier (governed synthesis)
+
+Activation, composition and accumulation describe transitions within the canonical conversion chain. Cross-organizational propagation is bounded reuse of a return that increases independently usable capability elsewhere; coupled propagation may return new capability. Broad net amplification is an empirical hypothesis, never a calibrated scalar or universal measure of people.

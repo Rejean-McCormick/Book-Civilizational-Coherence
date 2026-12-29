@@ -7,6 +7,10 @@ This archive is a **book-production specification for an AI author**. It is not 
 
 V2 preserves the V1 research store while adding an explicit governance layer so an AI can distinguish current canon, hypotheses, experimental mechanisms, implementation targets, risks and historical material.
 
+## December 2026 alignment
+
+[The Human Potential Multiplier](core/23_HUMAN_POTENTIAL_MULTIPLIER.md) synthesizes existing conversion mechanisms and adds prospective cross-organizational and accountability hypotheses C48–C49, governed by the current canonical state, claims, traceability, risks and aligned chapter briefs. This is a specification update, not a completed manuscript or new validation report.
+
 ## V2 architecture
 
 \[

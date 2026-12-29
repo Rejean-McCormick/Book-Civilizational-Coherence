@@ -241,3 +241,7 @@ Classify examples as:
 - hypothetical stress test.
 
 Never let a hypothetical stress test silently become evidence.
+
+## Optional worked scenario — one maintenance insight across independent organizations
+
+A retired electromechanical technician in Québec, a cooperative, an engineering group and a vocational school could connect a recurring failure to scoped testing, validation and training. Trace recognition, semantic access, decision, execution, outcome, consent, reusable learning and independent adoption. Distinct institutions keep their authority. **SCENARIO, not evidence;** best in chapters 12, 16, 22–24. Keep the existing running case primary.

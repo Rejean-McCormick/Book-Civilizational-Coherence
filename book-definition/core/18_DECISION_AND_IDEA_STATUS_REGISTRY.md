@@ -82,3 +82,6 @@
 | Theory→Architecture→Narrative→Practice | CANONICAL PROJECT MAP | Layers distinct |
 | Single civilizational coherence score | REJECTED ASSUMPTION | Prefer profiles/latent inference |
 | Coherence studied through indicators | EMPIRICAL RESEARCH PROGRAM | Chapters 24–25 |
+| Activation / composition / accumulation as decomposition of conversion chain | CANONICAL THEORY (explanatory synthesis) | Clarifies existing thesis; not a separate numerical model |
+| Cross-organizational human potential multiplier | EMPIRICAL HYPOTHESIS | Net independent adaptation and coupled returns may increase capacity across domains; C48 |
+| Trusted civic deliberation may strengthen accountability pressure | EMPIRICAL HYPOTHESIS | Advisory channel and legitimate decision authority remain distinct; C49 |

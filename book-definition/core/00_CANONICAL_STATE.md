@@ -36,6 +36,12 @@ FutureCapacity
 
 The intellectual center of the book is in the **arrows**.
 
+## 2A. Human potential multiplier (December 2026)
+
+As an explanatory synthesis, activation makes latent capacities discoverable and accessible, composition brings them into legitimate coordinated action, and accumulation converts results and failures into reusable future capability. Propagation between autonomous organizations can make one's retained gains another's inputs; coupled feedback may yield broader cumulative capacity across shared organizational functions. This is a conditional empirical hypothesis, not a scalar or a change to the canonical thesis.
+
+See [The Human Potential Multiplier](23_HUMAN_POTENTIAL_MULTIPLIER.md). Coherence ≠ goodness; expertise ≠ sovereignty; replication precedes optional federation. The strong claim fails or narrows when results are not reused independently or dependency and harm grow faster than capability.
+
 ## 3. Distributed intelligence vs distributed potential
 
 \[

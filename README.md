@@ -12,6 +12,8 @@ The project investigates a central question:
 
 The working thesis is that a consequential part of this gap can be understood as **conversion loss**: failures of discovery, interpretation, qualification, semantic interoperability, judgment, attention, authority, execution, feedback, memory, and institutional composition.
 
+**December 2026 — the human potential multiplier.** The book now explicitly examines how activation, composition and accumulation of distributed capacity may propagate reusable returns between autonomous organizations. This is a conditional civilizational hypothesis, integrated with the existing non-domination and falsifiability commitments. See the [governed synthesis](book-definition/core/23_HUMAN_POTENTIAL_MULTIPLIER.md) and [V2 changelog](book-definition/CHANGELOG_V2.md).
+
 The book's central conceptual chain is:
 
 \[

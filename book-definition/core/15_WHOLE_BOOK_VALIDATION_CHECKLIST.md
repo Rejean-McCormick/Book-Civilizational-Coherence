@@ -127,3 +127,11 @@
 - [ ] Shared primitives do not erase domain-specific safety, legal, epistemic or authority constraints.
 - [ ] Human–AI project-development history is not presented as independent validation.
 - [ ] Cross-domain reuse claims expose failure criteria and counterexamples.
+
+## Human potential multiplier
+
+- [ ] Activation, composition and accumulation belong to the established conversion chain, not an invented quantitative formula.
+- [ ] C48 tests independent cross-organizational reuse and net gains; local output or adoption alone does not prove propagation.
+- [ ] C49 is conditional and maintains civic equality and advice/authority separation.
+- [ ] Rights, corrections, burdens, domain-specific constraints, dependency and exit remain visible.
+- [ ] No scenario, draft, intended feature or historical validation count is misrepresented as empirical impact evidence.
